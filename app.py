@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Inventario Prensa y Radio — Servidor Flask + SQLite
-Ejecutar: python3 server.py
+Ejecutar: python3 app.py
 Acceder desde cualquier dispositivo en la red: http://<IP_DE_ESTA_PC>:5000
 """
 

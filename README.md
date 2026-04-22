@@ -24,7 +24,7 @@ pip install -r requirements.txt
 
 2. **Iniciar el servidor**:
 ```bash
-python server.py
+python app.py
 ```
 
 3. **Acceder**:
@@ -60,7 +60,7 @@ Los datos se guardan en `inventario.db` (SQLite). Al primer arranque, el sistema
 ## 📁 Estructura
 ```
 inventario-app/
-├── server.py        ← Servidor Flask
+├── app.py           ← Servidor Flask
 ├── static/          ← Interfaz (HTML/CSS/JS)
 ├── seed_data.json   ← Datos de inicio
 ├── requirements.txt ← Dependencias
